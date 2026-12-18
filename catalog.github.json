@@ -3,7 +3,7 @@
   "entries": [
     {
       "id": "edu.fieldnotes",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "title": "Field Notes",
       "description": "Turn a week of rain gauge readings into a report. Track missing days, calibrate a second gauge and check the results in JavaScript and SQL.",
       "category": "Data Science",
@@ -20,8 +20,8 @@
         "Statistics"
       ],
       "minutes": 40,
-      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/2e9f06be3a7ebad0b896629ce2a15bbffccfb8f8/packages/edu.fieldnotes.json",
-      "sha256": "815251589ca0aaf7b7da7d5ccf868e287b93750b323e637e19d5837349778247"
+      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/d2130d16a11391338db1cd86cae158c94da9184d/packages/edu.fieldnotes.json",
+      "sha256": "3973f542723195558b331e34c32b29b7108ad352d12278ac0853b931c6be020c"
     },
     {
       "id": "org.hallpass.agentic-engineering",
@@ -50,7 +50,7 @@
         "SQL"
       ],
       "minutes": 255,
-      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/2e9f06be3a7ebad0b896629ce2a15bbffccfb8f8/packages/org.hallpass.agentic-engineering.json",
+      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/d2130d16a11391338db1cd86cae158c94da9184d/packages/org.hallpass.agentic-engineering.json",
       "sha256": "8340f75de848e79bd046cb35f7c48596fb0af0a1314a1d06c0c84da729ac1d44"
     },
     {
@@ -75,7 +75,7 @@
         "Audit a Model Release"
       ],
       "minutes": 313,
-      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/2e9f06be3a7ebad0b896629ce2a15bbffccfb8f8/packages/org.hallpass.ai.json",
+      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/d2130d16a11391338db1cd86cae158c94da9184d/packages/org.hallpass.ai.json",
       "sha256": "36ecb6379abde4b2398115ee209a625c2ba709a863eaa02be5bef424e3feea39"
     },
     {
@@ -104,7 +104,7 @@
         "Build a Market Snapshot Reader"
       ],
       "minutes": 473,
-      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/2e9f06be3a7ebad0b896629ce2a15bbffccfb8f8/packages/org.hallpass.chain.json",
+      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/d2130d16a11391338db1cd86cae158c94da9184d/packages/org.hallpass.chain.json",
       "sha256": "6db5faccb37007f48c6a733fb008ecc5e2f53f5b0b47e095d2184ca4bb32fc6f"
     },
     {
@@ -126,7 +126,7 @@
         "Python"
       ],
       "minutes": 6080,
-      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/2e9f06be3a7ebad0b896629ce2a15bbffccfb8f8/packages/org.hallpass.cs.json",
+      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/d2130d16a11391338db1cd86cae158c94da9184d/packages/org.hallpass.cs.json",
       "sha256": "4f897fe1c4d4e897f099ecb5032eddc14625ccb3c1f4a92752d4705963ad4bbf"
     },
     {
@@ -146,7 +146,7 @@
         "Arts"
       ],
       "minutes": 2870,
-      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/2e9f06be3a7ebad0b896629ce2a15bbffccfb8f8/packages/org.hallpass.general.json",
+      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/d2130d16a11391338db1cd86cae158c94da9184d/packages/org.hallpass.general.json",
       "sha256": "b8c4e3daf957d3de08acd80d8aa193ac92db2e3a69784c1fbf042303cce4f698"
     },
     {
@@ -169,7 +169,7 @@
         "Calibrate a Quantum Readout"
       ],
       "minutes": 228,
-      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/2e9f06be3a7ebad0b896629ce2a15bbffccfb8f8/packages/org.hallpass.quantum.json",
+      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/d2130d16a11391338db1cd86cae158c94da9184d/packages/org.hallpass.quantum.json",
       "sha256": "1feeb165fa2c1d8dfd3382f478383af1c076b783bb15050fc3ee7193ced6298d"
     },
     {
@@ -192,7 +192,7 @@
         "Git"
       ],
       "minutes": 125,
-      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/2e9f06be3a7ebad0b896629ce2a15bbffccfb8f8/packages/org.hallpass.vibe-coding.json",
+      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/d2130d16a11391338db1cd86cae158c94da9184d/packages/org.hallpass.vibe-coding.json",
       "sha256": "9e1e690ec65b1eb3be71f6d297fb513fe28afc9911d1cbce91a0604810517a08"
     },
     {
@@ -225,7 +225,7 @@
         "Capstone · The Night Shift"
       ],
       "minutes": 867,
-      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/2e9f06be3a7ebad0b896629ce2a15bbffccfb8f8/packages/org.hallpass.web.json",
+      "package": "https://raw.githubusercontent.com/SYMBaiEX/hall-pass-marketplace/d2130d16a11391338db1cd86cae158c94da9184d/packages/org.hallpass.web.json",
       "sha256": "93027f670d21846e1594b9bd82403cc78892dd3ede563693f57e424bf2ead9c8"
     }
   ]
