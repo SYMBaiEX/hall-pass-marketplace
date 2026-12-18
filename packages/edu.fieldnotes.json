@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "edu.fieldnotes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": "^0.1",
   "title": "Field Notes",
   "description": "Turn a week of rain gauge readings into a report. Track missing days, calibrate a second gauge and check the results in JavaScript and SQL.",
@@ -25,7 +25,7 @@
   ],
   "minutes": 40,
   "published": "2026-12-15",
-  "revised": "2026-12-15",
+  "revised": "2026-12-18",
   "dependencies": {},
   "assets": [
     {
@@ -92,7 +92,8 @@
                 "hint": "Subtract the number of gaps from seven.",
                 "feedback": "Three dry days and three wet days give six measurements. The gap accounts for the seventh day.",
                 "xp": 10
-              }
+              },
+              "example": "Readings (mm)    3   0   —   —   4\nRecorded days    3 of 5\nCoverage         3 ÷ 5 = 60%"
             },
             {
               "id": "sample-mean",
@@ -116,7 +117,8 @@
                 "hint": "The recorded rainfall totals 12 mm. How many measurements did you count?",
                 "feedback": "12 ÷ 6 = 2 mm per observed day. A full-week mean would require information about Wednesday.",
                 "xp": 15
-              }
+              },
+              "example": "Readings (mm)    4   —   0   5\nTotal            4 + 0 + 5 = 9 mm\nMean             9 ÷ 3 = 3 mm per observed day"
             }
           ]
         },
@@ -139,7 +141,8 @@
                 "hint": "Set the bias using the first sample. Subtract consecutive readings to get the weight.",
                 "feedback": "The fitted line is y = 2x + 1. Matching the calibration points does not establish accuracy beyond two ticks.",
                 "xp": 20
-              }
+              },
+              "example": "Ticks           0   1   2\nMeasured (mm)   2   6  10\nEach tick adds 4 mm. The gauge starts at 2 mm.\nAt 3 ticks, the prediction is 4 × 3 + 2 = 14 mm."
             },
             {
               "id": "comparison",
