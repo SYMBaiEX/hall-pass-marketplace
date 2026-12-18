@@ -1,0 +1,52 @@
+name: Publish marketplace
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publish-marketplace
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && github.repository == 'SYMBaiEX/hall-pass-marketplace'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -B scripts/assemble.py --check
+          python3 -B scripts/inventory.py --check
+          python3 -B -m unittest -v
+          python3 -B catalog.py check
+          python3 -B catalog.py release "$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          python3 -B catalog.py check --repo "$GITHUB_REPOSITORY"
+  publish:
+    needs: verify
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Advance only the index branch from the latest reviewed revision
+        run: |
+          set -euo pipefail
+          python3 -B catalog.py release "$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          python3 -B catalog.py check --repo "$GITHUB_REPOSITORY"
+          if [ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]; then
+            echo 'Superseded by a newer revision'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          parent=()
+          if git ls-remote --exit-code origin refs/heads/published >/dev/null; then
+            git fetch --no-tags origin refs/heads/published
+            parent=(-p "$(git rev-parse FETCH_HEAD)")
+          fi
+          blob=$(git hash-object -w catalog.github.json)
+          tree=$(printf '100644 blob %s\tcatalog.github.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "Index $GITHUB_SHA")
+          git push origin "$commit:refs/heads/published"
